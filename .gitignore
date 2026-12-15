@@ -13,3 +13,6 @@
 *.fdb_latexmk
 *.fls
 *.synctex.gz
+
+# MAC
+.DS_Store
