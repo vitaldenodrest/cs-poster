@@ -1,3 +1,5 @@
+% !TEX program = lualatex
+
 % Unofficial UChicago CS Poster Template
 % v1.1.0 released September 8, 2022
 % https://github.com/k4rtik/uchicago-poster
@@ -13,7 +15,7 @@
 \usepackage{lmodern}
 \usepackage[size=custom,width=120,height=72,scale=1.0]{beamerposter}
 \usetheme{gemini}
-\usecolortheme{uchicago}
+\usecolortheme{cs}
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{doi}
@@ -47,18 +49,18 @@
 
 \title{Some fancy title: followed by some more text}
 
-\author{Alyssa P. Hacker \inst{1} \and Ben Bitdiddle \inst{2} \and Lem E. Tweakit \inst{2}}
+\author{Vital de Nodrest}
 
-\institute[shortinst]{\inst{1} Some Institute \samelineand \inst{2} Another Institute}
+%\institute[shortinst]{\inst{1} Some Institute \samelineand \inst{2} Another Institute}
 
 % ====================
 % Footer (optional)
 % ====================
 
 \footercontent{
-  \href{https://www.example.com}{https://www.example.com} \hfill
-  ABC Conference 2025, New York --- XYZ-1234 \hfill
-  \href{mailto:alyssa.p.hacker@example.com}{alyssa.p.hacker@example.com}}
+  \href{https://github.com/vitaldenodrest/dl-mva}{github.com/vitaldenodrest/dl-mva}\hfill
+  Deep Learning 2026-2027, Master MVA\hfill
+  \href{mailto:vital.denodrest@gmail.com}{vital.denodrest@gmail.com}}
 % (can be left out to remove footer)
 
 % ====================
@@ -66,8 +68,8 @@
 % ====================
 
 % use this to include logos on the left and/or right side of the header:
-% \logoright{\includegraphics[height=7cm]{logo1.pdf}}
-% \logoleft{\includegraphics[height=7cm]{logo2.pdf}}
+ %\logoright{\includegraphics[height=7cm]{cs-logo-white.pdf}}
+ \logoleft{\includegraphics[height=7cm]{logos/cs.png}}
 
 % ====================
 % Body
@@ -75,14 +77,15 @@
 
 \begin{document}
 \addtobeamertemplate{headline}{}
-{
-    \begin{tikzpicture}[remember picture,overlay]
-      \node [anchor=north west, inner sep=3cm] at ([xshift=0.0cm,yshift=1.0cm]current page.north west)
-      {\includegraphics[height=5.0cm]{logos/uc-logo-white.eps}}; % also try shield-white.eps
-      \node [anchor=north east, inner sep=3cm] at ([xshift=0.0cm,yshift=2.5cm]current page.north east)
-      {\includegraphics[height=8.0cm]{logos/cs-logo-white.png}};
-    \end{tikzpicture}
-}
+
+%{
+%    \begin{tikzpicture}[remember picture,overlay]
+%      \node [anchor=north west, inner sep=3cm] at ([xshift=0.0cm,yshift=1.0cm]current page.north west)
+%      {\includegraphics[height=5.0cm]{logos/uc-logo-white.eps}}; % also try shield-white.eps
+%      \node [anchor=north east, inner sep=3cm] at ([xshift=0.0cm,yshift=2.5cm]current page.north east)
+%      {\includegraphics[height=8.0cm]{logos/cs-logo-white.png}};
+%    \end{tikzpicture}
+%}
 
 \begin{frame}[t]
 \begin{columns}[t]
