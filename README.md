@@ -1,10 +1,6 @@
-[![Overleaf Template](https://img.shields.io/badge/Overleaf-Template-success?logo=overleaf)](https://www.overleaf.com/latex/templates/unofficial-poster-template-for-uchicago-computer-science/kbbmbdxwbypb)
-[![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/k4rtik/uchicago-poster)](https://github.com/k4rtik/uchicago-poster/releases)
+# Unofficial Poster Template for CentraleSupélec
 
-
-# Unofficial Poster Template for UChicago Computer Science
-
-A fork of [Gemini](https://github.com/anishathalye/gemini). Also available on [Overleaf](https://www.overleaf.com/latex/templates/unofficial-poster-template-for-uchicago-computer-science/kbbmbdxwbypb).
+A fork of [uchicago-poster](https://github.com/k4rtik/uchicago-poster), which is a fork of [Gemini](https://github.com/anishathalye/gemini).
 
 ## Dependencies
 
